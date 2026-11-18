@@ -1,0 +1,59 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/clazz/index",
+			"style": {
+				"navigationBarTitleText": "班级管理"
+			}
+		},
+		{
+			"path": "pages/stu/index",
+			"style": {
+				"navigationBarTitleText": "学员管理"
+			}
+		},
+		{
+			"path": "pages/dept/index",
+			"style": {
+				"navigationBarTitleText": "部门管理"
+			}
+		},
+		{
+			"path": "pages/emp/index",
+			"style": {
+				"navigationBarTitleText": "员工管理"
+			}
+		},
+		{
+			"path": "pages/log/index",
+			"style": {
+				"navigationBarTitleText": "日志管理"
+			}
+		},
+		{
+			"path": "pages/report/emp/index",
+			"style": {
+				"navigationBarTitleText": "员工信息统计"
+			}
+		},
+		{
+			"path": "pages/report/stu/index",
+			"style": {
+				"navigationBarTitleText": "学员信息统计"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "Tlias智能学习辅助系统",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
